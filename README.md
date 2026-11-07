@@ -157,6 +157,11 @@ on the console (`glos/testing/`), `testing-clean.sh gtasa` takes them off,
 |---|---|---|
 | `upstream/gtasa_vita` | [TheOfficialFloW/gtasa_vita](https://github.com/TheOfficialFloW/gtasa_vita) (MIT) | `9694171` |
 
+## Licence
+
+The port's own code is MIT (`LICENSE`); `package.sh` puts a copy into the game folder's
+`licenses/`. Third-party code it carries keeps its own licence (below).
+
 ## Third-party components
 
 Code carried over from the Vita loaders it names keeps their MIT notices;
